@@ -24,8 +24,9 @@ nav a:hover,nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 main{padding:0 clamp(20px,4vw,56px) 80px;min-height:60vh}
 .gallery{columns:3 320px;column-gap:14px}
 @media(max-width:600px){
-  .gallery{columns:auto;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-  .gallery button{flex:0 0 82%;margin:0;scroll-snap-align:center}
+  .gallery{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .gallery button{margin:0;aspect-ratio:1/1}
+  .gallery img{height:100%;object-fit:cover}
 }
 .gallery button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:var(--ph);cursor:zoom-in;break-inside:avoid}
 .gallery img{display:block;width:100%;height:auto}
