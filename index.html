@@ -33,7 +33,6 @@ main{padding:0 clamp(20px,4vw,56px) 80px;min-height:60vh}
 .about p{margin-bottom:1.2em;max-width:62ch}
 .about p:last-child{margin-bottom:0}
 .about img{width:100%;max-width:280px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;display:block;background:var(--ph)}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
 form{display:grid;gap:16px;margin-top:28px}
 label{display:grid;gap:6px;color:var(--mute);font-size:14px}
 input,textarea{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);padding:12px 14px;border-radius:2px}
@@ -49,6 +48,18 @@ footer nav a{color:var(--mute)}
 #lb button:hover{opacity:1}
 #lb .x{top:6px;right:10px}#lb .p{left:6px;top:50%}#lb .n{right:6px;top:50%}
 #lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#bbb;font-size:14px}
+@media(max-width:760px){
+  .about{grid-template-columns:1fr;gap:24px}
+  .about img{max-width:220px}
+}
+@media(max-width:600px){
+  header{flex-direction:column;align-items:flex-start;gap:12px;padding:20px}
+  main{padding:0 14px 60px}
+  .gallery{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .gallery button{margin:0;aspect-ratio:1/1}
+  .gallery img{height:100%;object-fit:cover}
+  footer{flex-direction:column;align-items:flex-start;gap:10px;padding:24px 20px}
+}
 </style>
 </head>
 <body>
