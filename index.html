@@ -23,6 +23,10 @@ nav a{text-decoration:none;color:var(--mute);padding:4px 0;border-bottom:1px sol
 nav a:hover,nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 main{padding:0 clamp(20px,4vw,56px) 80px;min-height:60vh}
 .gallery{columns:3 320px;column-gap:14px}
+@media(max-width:600px){
+  .gallery{columns:auto;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+  .gallery button{flex:0 0 82%;margin:0;scroll-snap-align:center}
+}
 .gallery button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:var(--ph);cursor:zoom-in;break-inside:avoid}
 .gallery img{display:block;width:100%;height:auto}
 .intro{font:400 clamp(26px,3.4vw,42px)/1.25 "Newsreader",serif;max-width:24ch;margin:12px 0 36px}
@@ -57,8 +61,7 @@ footer nav a{color:var(--mute)}
 
 const SITE = {
   name: "nchamba",
-  tagline: "Portraits and editorial photographer.",
-  email: "info@nchambacreative.co.ke",
+  tagline: "Portraits and editorial photographer | Creative."
   socials: [
     { label: "Instagram", url: "https://instagram.com/d.nchmb" },
     { label: "YouTube",   url: "https://youtube.com/@theNCHMB" },
