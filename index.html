@@ -23,6 +23,10 @@ nav a{text-decoration:none;color:var(--mute);padding:4px 0;border-bottom:1px sol
 nav a:hover,nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 main{padding:0 clamp(20px,4vw,56px) 80px;min-height:60vh}
 .gallery{columns:3 320px;column-gap:14px}
+@media(max-width:600px){
+  .gallery{columns:auto;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+  .gallery button{flex:0 0 82%;margin:0;scroll-snap-align:center}
+}
 .gallery button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:var(--ph);cursor:zoom-in;break-inside:avoid}
 .gallery img{display:block;width:100%;height:auto}
 .intro{font:400 clamp(26px,3.4vw,42px)/1.25 "Newsreader",serif;max-width:24ch;margin:12px 0 36px}
@@ -57,25 +61,22 @@ footer nav a{color:var(--mute)}
 
 const SITE = {
   name: "nchamba",
-  tagline: "Portraits and editorial photographer | Creative."
+  tagline: "Portraits and editorial photographer | Creative.",
+  email: "info@nchambacreative.co.ke",
   socials: [
     { label: "Instagram", url: "https://instagram.com/d.nchmb" },
-    { label: "YouTube",   url: "https://youtube.com/@theNCHMB" },
-    { label: "Email",     url: "mailto:info@nchambacreative.co.ke" }
+    { label: "YouTube",   url: "https://youtube.com/@theNCHMB" }
   ],
   about: {
-    photo: "Images/nchamba_1.jpg",   
+    photo: "Images/nchamba_1.jpg",
     text: [
       "I'm Dan Nchamba, a photographer based in Nyeri, Kenya. I capture portraits, events, and brand stories, turning moments into lasting memories.",
-
       "I enjoy working with people, bringing their ideas to life, and creating images that stand out. For bookings, collaborations, or enquiries, feel free to get in touch through my contact page."
     ]
   },
-
   categories: [
-    { id: "portrait",     title: "Portrait",     photos: ["Images/wilcard-1.jpg", "Images/wildcard-3.jpg", "Images/wildcard-4.jpg", "Images/wildcard-5.jpg", "Images/wildcard-14.jpg", "Images/joy-1.jpg", "Images/kibowen-2.jpg", "Images/eva_34.jpg", "Images/njoki-2.jpg", "Images/eva_4.jpg", "Images/eva_5.jpg", "Images/beth-8.jpg", "Images/beth-10.jpg", "Images/beth-3.jpg", "Images/beth-15.jpg"] },   // e.g. ["photos/portrait-01.jpg", "photos/portrait-02.jpg"]
-  ] 
-  
+    { id: "portrait", title: "Portrait", photos: ["Images/wilcard-1.jpg", "Images/wildcard-3.jpg", "Images/wildcard-4.jpg", "Images/wildcard-5.jpg", "Images/wildcard-14.jpg", "Images/joy-1.jpg", "Images/kibowen-2.jpg", "Images/eva_34.jpg", "Images/njoki-2.jpg", "Images/eva_4.jpg", "Images/eva_5.jpg", "Images/beth-8.jpg", "Images/beth-10.jpg", "Images/beth-3.jpg", "Images/beth-15.jpg"] }
+  ]
 };
 /* ============================================================ */
 
