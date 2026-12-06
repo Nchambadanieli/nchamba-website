@@ -23,11 +23,6 @@ nav a{text-decoration:none;color:var(--mute);padding:4px 0;border-bottom:1px sol
 nav a:hover,nav a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
 main{padding:0 clamp(20px,4vw,56px) 80px;min-height:60vh}
 .gallery{columns:3 320px;column-gap:14px}
-@media(max-width:600px){
-  .gallery{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .gallery button{margin:0;aspect-ratio:1/1}
-  .gallery img{height:100%;object-fit:cover}
-}
 .gallery button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:var(--ph);cursor:zoom-in;break-inside:avoid}
 .gallery img{display:block;width:100%;height:auto}
 .intro{font:400 clamp(26px,3.4vw,42px)/1.25 "Newsreader",serif;max-width:24ch;margin:12px 0 36px}
@@ -47,9 +42,6 @@ textarea{min-height:140px;resize:vertical}
 .btn:hover{opacity:.85}
 footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px clamp(20px,4vw,56px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer nav a{color:var(--mute)}
-@media(max-width:600px){
-  footer{flex-direction:column;align-items:flex-start;gap:10px}
-}
 #lb{position:fixed;inset:0;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;z-index:10}
 #lb.open{display:flex}
 #lb img{max-width:92vw;max-height:88vh;object-fit:contain}
